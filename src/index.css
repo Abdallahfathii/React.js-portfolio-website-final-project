@@ -20,7 +20,7 @@ html {
 
 :root {
   --primary: #000;
-  --secondary: rgb(24 24 27);
+  --secondary: rgb(54, 54, 61);
   --border: rgba(63, 63, 70, 0.4);
 
   --title: rgb(244 244 245);
